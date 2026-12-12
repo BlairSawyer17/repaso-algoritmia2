@@ -27,7 +27,7 @@ for(let i = 1; i < inventario.length; i++){
     }
 }
 
-console.log(`Más caro: ${masCaro.nombre} (${masCaro.precio})`);
+console.log(`Más caro: ${masCaro.nombre} ($${masCaro.precio})`);
 
 function buscarPorCodigo(inventario, codigo){
     let encontrado = null;
