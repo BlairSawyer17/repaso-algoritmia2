@@ -4,7 +4,7 @@ const subtotal = precio * cantidad, iva = Math.round(subtotal * 0.19), total = s
 
 console.log(`Producto : ${nombre}`);
 console.log(`Precio: $${precio}`);
-console.log(`Stock: ${stock}`);
+console.log(`Stock: ${stock} unidades`);
 
 console.log("typeof nombre: ",String(typeof(nombre)));
 console.log("typeof precio: ",String(typeof(precio)));
