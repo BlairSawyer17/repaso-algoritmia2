@@ -32,6 +32,8 @@ console.log(`¿Envío gratis?: ${envioGratis}`);
 
 // "5" + 3 deberá entregar como resultado 53 ya que al ser "5" un String el operador + concatena el "5" con el 3 y lo devuelve como string.
 // "5" * 3 debería entregar como resultado 15 ya que el operador lógico * sí convierte el string a number si es posible por lo que sí multiplica y devuelve como number.
+// "8500" === 8500 debería entregar false, ya que se está usando el comparador de igualdad absoluta, es decir que compara tanto el contenido como el tipo de dato y, aunque ambos tengan 8500 uno es un string y el otro un number por lo que no son iguales. Si se utilizara el comparador == sería true porque ese sí suele ignorar el tipo de dato.
 
 console.log(`"5" + 3 -> ${"5" + 3}`);
 console.log(`"5" * 3 -> ${"5" * 3}`);
+console.log(`"8500" === 8500 -> ${"8500" === 8500}`)
